@@ -719,7 +719,7 @@ public class App {
         
         <!-- Announcement Badge -->
         <div class="batch-announcement">
-            🎉 Announcing New Batch Onn
+            🎉 Announcing New Batch On
         </div>
         
         <div class="main-icons">
